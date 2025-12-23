@@ -148,15 +148,3 @@ If you like this project:
 * ⭐ Star the repository
 * 🍴 Fork it
 * 🧠 Learn and build something amazing!
-
----
-
-If you want, I can also:
-
-* Add **research-paper style explanation**
-* Make it **college-submission ready**
-* Add **API documentation**
-* Create a **diagram image**
-* Rewrite it as a **startup / product README**
-
-Just tell me 👍
