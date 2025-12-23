@@ -1,4 +1,4 @@
-# 🎓 AI-Based Attendance System using Face Recognition
+## 🎓 AI-Based Attendance System using Face Recognition
 
 An **AI-powered Smart Attendance System** that automatically marks student attendance using **face recognition**.
 The system leverages **Machine Learning (InsightFace – FaceAnalysis)** with a **Django backend** and a **Raspberry Pi** for real-time image capture in classrooms.
